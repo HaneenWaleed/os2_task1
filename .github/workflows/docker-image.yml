@@ -17,5 +17,7 @@ jobs:
     - name: "printing name"
       run: echo Haneen
     - uses: actions/checkout@v4
+    - name: "Docker Login"
+      run: docker login --username ${{ secrets.DOCKER_USERNAME}} --password ${{secrets.DOCKER_TOKEN}}
     - name: Build the Docker image
       run: docker build . --file Dockerfile --tag my-landing-page:latest
