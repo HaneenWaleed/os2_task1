@@ -1,0 +1,214 @@
+.pricing{
+    width: 100%;
+    .container{
+        width: 85%;
+        margin: 100px auto;
+        .intro{
+            width: fit-content;
+            padding: 5px 20px;
+            border: 1px solid #ffffff1f;
+            background: linear-gradient(135deg, #ffffff17, #ffffff08);
+            color: var(--gray-text);
+            border-radius: 20px;
+            font-size: 12px;
+            margin-bottom: 20px;
+            text-transform: uppercase;
+            letter-spacing: 3.6px;
+            margin-left: auto;
+            margin-right: auto;
+        }
+        h2{
+            color: white;
+            font-size: 50px;
+            font-weight: 600;
+            text-align: center;
+            margin-bottom: 20px;
+            .ai{
+                background-image: var(--gradient-primary);
+                -webkit-background-clip: text;
+                -webkit-text-fill-color: transparent;
+                background-clip: text;
+            }
+        }
+        .desc{
+            text-align: center;
+        }
+        .cards{
+            width: 85%;
+            margin: auto;
+            display: flex;
+            justify-content: space-between;
+            margin-top: 40px;
+            .starter,.most-pop,.enterprise{
+                padding: 30px;
+                height: 450px;
+                width: calc(95%/3);
+                background: linear-gradient(135deg, #ffffff17, #ffffff08);
+                border: 1px solid #ffffff1f;
+                backdrop-filter: blur(28px) saturate(160%);
+                border-radius: 20px;
+                h4{
+                    color: white;
+                    font-size: 16px;
+                    font-weight: 500;
+                    margin-bottom: 20px;
+                }
+                p{
+                    font-size: 14px;
+                    span{
+                        color: white;
+                        font-size: 50px;
+                        font-weight: 600;
+                    }
+                    margin-top: 20px;
+                }
+                .pros{
+                    margin-top: 20px;
+                    div{
+                        display: flex;
+                        margin-bottom: 10px;
+                        span{
+                            width: 20px;
+                            height: 20px;
+                            display: flex;
+                            justify-content: center;
+                            align-items: center;
+                            font-size: 12px;
+                            color: var(--aurora-cyan-2);
+                            border-radius: 50%;
+                            /* border: 1px solid var(--aurora-cyan-2); */
+                            background-color: var(--aurora-cyan-30);
+                            margin-right: 8px;
+                        }
+                        p{
+                            margin-top: 0px;
+                        }
+                    }
+                }
+                button{
+                    width: 100%;
+                    height: 40px;
+                    border-radius: 20px;
+                    margin-top: 20px;
+                    text-transform: capitalize;
+                    color: white;
+                    border: 1px solid #ffffff1f;
+                    transition: ease 0.5s;
+                    background: linear-gradient(135deg, #ffffff0f, #ffffff05);
+                    &:hover{
+                        background-color: #ffffff1f;
+                    }
+                }
+            }
+            .most-pop{
+                padding: 15px 25px;
+                border-radius: 35px;
+                border: 0px;
+                text-transform: capitalize;
+                /* color: #050816; */
+                background-color: var(--aurora-cyan);
+                transform: scaleY(1.1);
+                position: relative;
+                overflow: hidden;
+                .cont{
+                    z-index: 1;
+                    position: relative;
+                    text-transform: capitalize;
+                    /* color: #050816; */
+                    color: white !important;
+                }
+                &::before{
+                    content: "";
+                    width: 130%;
+                    height: 500px;
+                    transform: skewX(-45deg);
+                    position: absolute;
+                    top: 0;
+                    left: 0;
+                    z-index: 0;
+                    filter: blur(10px);
+                    background: linear-gradient(120deg,#59D8FF 0%,  #A855F7 5%, #8B5CF6 95% , #59D8FF 100%);
+                    transition: ease 1s;
+                    transform: skewX(-25deg);
+                    animation: gradientt 5s ease infinite alternate;
+                }
+            }
+        }
+    }
+}
+
+.most-pop {
+    .cont {
+        color: white;
+
+        p {
+            color: #fff9;
+        }
+
+        h4 {
+            color: #fff9;
+        }
+
+        .pros p {
+            color: #fff9;
+        }
+    }
+}
+@keyframes gradientt {
+    0% {
+        left: -100px;
+    }
+
+    100% {
+        left: -10px;
+    }
+}
+
+@media  (min-width: 1024px) and (max-width:1100px) {
+    /* nav bar */
+    .pricing{
+        .container{
+            width: 90%;
+            .cards{
+                width: 100%;
+            }
+        }
+    }
+}
+
+/* tablet */
+@media (min-width: 768px) and (max-width:1023px){
+    /* nav bar */
+    .pricing{
+        .container{
+            width: 95%;
+            .cards{
+                width: 100%;
+                flex-direction: column;
+                gap: 40px;
+                 .starter,.most-pop,.enterprise{
+                    width: 100%;
+                    /* margin-top: 20px; */
+                 }
+            }
+        }
+    }
+}
+
+@media (max-width:767px){
+    .pricing{
+        .container{
+            width: 95%;
+            padding: 250px 0px;
+            .cards{
+                width: 100%;
+                flex-direction: column;
+                gap: 40px;
+                 .starter,.most-pop,.enterprise{
+                    width: 100%;
+                    /* margin-top: 30px; */
+                 }
+            }
+        }
+    }
+}

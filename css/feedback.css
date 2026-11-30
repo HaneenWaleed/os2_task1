@@ -1,0 +1,111 @@
+.feedback{
+    width: 100%;
+    .container{
+        width: 100%;
+        display: flex;
+        flex-direction: column;
+        justify-content: center;
+        align-items: center;
+        overflow: hidden;
+        mask-image: linear-gradient(
+            to right,
+            transparent 0%,
+            black 12%,
+            black 88%,
+            transparent 100%
+        );
+
+        -webkit-mask-image: linear-gradient(
+            to right,
+            transparent 0%,
+            black 12%,
+            black 88%,
+            transparent 100%
+        );
+        .intro{
+            width: fit-content;
+            padding: 5px 20px;
+            border: 1px solid #ffffff1f;
+            background: linear-gradient(135deg, #ffffff17, #ffffff08);
+            color: var(--gray-text);
+            border-radius: 20px;
+            font-size: 12px;
+            margin-bottom: 20px;
+            text-transform: uppercase;
+            letter-spacing: 3.6px;
+            margin-left: auto;
+            margin-right: auto;
+        }
+        h2{
+            color: white;
+            font-size: 50px;
+            font-weight: 600;
+            text-align: center;
+            margin-bottom: 20px;
+            .ai{
+                background-image: var(--gradient-primary);
+                -webkit-background-clip: text;
+                -webkit-text-fill-color: transparent;
+                background-clip: text;
+            }
+        }
+        .track{
+            /* width:100%; */
+            display: flex;
+            gap: 30px;
+            /* overflow: hidden; */
+            padding: 20px 0px;
+            .card{
+                padding: 30px 25px;
+                border-radius: 16px;
+                min-width: 400px;
+                border: 1px solid #ffffff1f;
+                background: linear-gradient(135deg, #ffffff17, #ffffff08);
+                display: flex;
+                flex-direction: column;
+                gap: 20px;
+                transition: ease 0.8s;
+                .stars{
+                    color: var(--aurora-cyan);
+                    font-size: 12px;
+                }
+                .review{
+                    color: #fffc;
+                    font-size: 14px;
+                    font-family: Inter;
+                }
+                .person{
+                    display: flex;
+                    align-items: center;
+                    .icon{
+                        width: 40px;
+                        height: 40px;
+                        border-radius: 50%;
+                        display: flex;
+                        justify-content: center;
+                        align-items: center;
+                        color: white;
+                        font-weight: bold;
+                        font-size: 14px;
+                        margin-right: 10px;
+                        background: var(--gradient-icon);
+                    }
+                    .details{
+                        p{
+                            font-size: 13px;
+                            font-family: Inter;
+                        }
+                        .name{
+                            color: #fffc;
+                            margin-bottom: 2px;
+                        }
+                        
+                    }
+                }
+                &:hover{
+                    transform: scale(1.05);
+                }
+            }
+        }
+    }
+}

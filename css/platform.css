@@ -1,0 +1,79 @@
+.platform{
+    width: 100%;
+    .container{
+        width: 85%;
+        margin: 150px auto;
+        display: flex;
+        flex-direction: column;
+        justify-content: center;
+        align-items: center;
+        .intro{
+            width: fit-content;
+            padding: 5px 20px;
+            border: 1px solid #ffffff1f;
+            background: linear-gradient(135deg, #ffffff17, #ffffff08);
+            color: var(--gray-text);
+            border-radius: 20px;
+            font-size: 12px;
+            margin-bottom: 20px;
+            text-transform: uppercase;
+            letter-spacing: 3.6px;
+            margin-left: auto;
+            margin-right: auto;
+        }
+        h2{
+            color: white;
+            font-size: 50px;
+            font-weight: 600;
+            text-align: center;
+            margin-bottom: 20px;
+            max-width: 60%;
+            .ai{
+                background-image: var(--gradient-primary);
+                -webkit-background-clip: text;
+                -webkit-text-fill-color: transparent;
+                background-clip: text;
+            }
+        }
+        .description{
+            max-width: 60%;
+            text-align: center;
+            line-height: 27px;
+            margin-bottom: 50px;
+        }
+        .cards{
+            width: 100%;
+            display: grid;
+            grid-template-columns: repeat(3,auto);
+            gap: 30px;
+            .card{
+                padding: 30px;
+                border-radius: 25px;
+                border: 1px solid #ffffff1f;
+                background: linear-gradient(135deg, #ffffff17, #ffffff08);
+                .icon{
+                    width: 50px;
+                    height: 50px;
+                    border-radius: 50%;
+                    display: flex;
+                    justify-content: center;
+                    align-items: center;
+                    background: linear-gradient(135deg, #ffffff17, #ffffff08);
+                    color: var(--aurora-cyan);
+                }
+                h3{
+                    color: white;
+                    font-size: 20px;
+                    font-weight: 600;
+                    font-family: Space Grotesk, Inter, sans-serif;
+                    margin-bottom: 15px;
+                    margin-top: 20px;
+                }
+                p{
+                    font-size: 14px;
+                    line-height: 25px;
+                }
+            }
+        }
+    }
+}

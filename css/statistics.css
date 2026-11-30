@@ -1,0 +1,126 @@
+.statistics{
+    width: 100%;
+    .container{
+        width: 85%;
+        /* margin: auto; */
+        padding: 120px;
+        margin:200px auto 200px;
+        backdrop-filter: blur(28px) saturate(160%);
+        background: linear-gradient(135deg, #ffffff17, #ffffff08);
+        border: 1px solid #ffffff1f;
+        border-radius: 30px;
+        position: relative;
+        overflow: hidden;
+        display: flex;
+        justify-content: center;
+        align-items: center;
+        .light{
+            display: flex;
+            gap: 200px;
+            position: absolute;
+            left: 30%;
+            div{
+                width: 150px;
+                height: 150px;
+                filter: blur(80px);
+            }
+            .left{
+                background-color: var(--aurora-cyan);
+                transform: translateY(-60px);
+            }
+            .right{
+                background-color: var(--aurora-violet);
+                transform: translateY(160px);
+            }
+        }
+        .content{
+            position: absolute;
+            display: flex;
+            width: 100%;
+            justify-content: space-evenly;
+            div{
+                h2,p{
+                    text-align: center;
+                }
+                h2{
+                    background-image: var(--gradient-primary);
+                    -webkit-background-clip: text;
+                    -webkit-text-fill-color: transparent;
+                    background-clip: text;
+                    font-size: 60px;
+                    font-weight: 600;
+                }
+                p{
+                    text-transform: uppercase;
+                    letter-spacing: 3.6px;
+                    font-size: 12px;
+                }
+            }
+        }
+    }
+}
+
+/* ------------ responsive --------------- `*/
+/* 1024laptop */
+
+@media  (min-width: 1024px) and (max-width:1100px) {
+    /* nav bar */
+    .statistics{
+        .container{
+            width: 90%;
+        }
+    }
+}
+
+/* tablet */
+@media (min-width: 768px) and (max-width:1023px){
+    /* nav bar */
+    .statistics{
+        .container{
+            width: 95%;
+            .content{
+            div{
+                h2{
+                    
+                    font-size: 50px;
+                    font-weight: 500;
+                }
+                p{
+                    
+                    font-size: 10px;
+                    letter-spacing: 3px;
+                }
+            }
+        }
+        }
+    }
+}
+
+@media (max-width:767px){
+    .statistics{
+        .container{
+            width: 95%;
+            padding: 250px 0px;
+            .light{
+                flex-direction: column;
+            }
+            .content{
+                flex-direction: column;
+                gap: 20px;
+            div{
+                
+                h2{
+                    
+                    font-size: 50px;
+                    font-weight: 500;
+                }
+                p{
+                    
+                    font-size: 10px;
+                    letter-spacing: 3px;
+                }
+            }
+        }
+        }
+    }
+}
